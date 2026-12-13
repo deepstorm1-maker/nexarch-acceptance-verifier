@@ -1,5 +1,25 @@
 # NEXARCH Acceptance Verifier
 
+Check a delivery against independently calculated answers and keep the failing example. The offline runner supports trusted Python commands that read and write a single JSON object.
+
+## Version 0.2 | Faster full checks
+
+**36 checks in 0.272 seconds with four workers, down from 0.975 seconds serially** on one test machine. The unchanged suite rejected all 36 registered and 12 later synthetic regressions. A fresh reviewer added no accuracy advantage. An eight-case shortcut missed six later faults.
+
+Read the [comparison, limitations and reproduction steps](study/README.md), [original protocol](STUDY02.md) and [raw timing runs](study/parallel_results.json).
+
+Use Python 3.10+ for version 0.2. From the repository root run the following offline commands. Choose a new directory name for each export.
+
+~~~sh
+python3 -B study/experiment.py --export local-cases
+python3 -B nexarch-acceptance/gate.py run study/dev_invoice.py local-cases/invoice_author.json --jobs 4
+python3 -B -m unittest -v
+~~~
+
+To check your own command supply a JSON array of objects with input and expected fields. Read the [optional Codex skill and runner guide](nexarch-acceptance/SKILL.md). Only run trusted code with bounded output. The default is one worker. Four workers are suitable when cases share no mutable state. Release decisions should include the full set of required examples. The skill runs on demand.
+
+## Original reconciliation lab
+
 **Two exports balance at 2,500 cents. Two receipts are wrong.** This small Python lab catches the false match by checking a delivered command against known answers, one receipt at a time.
 
 | Receipt | Cash in cents | Book in cents | Cash minus book |
@@ -11,11 +31,11 @@
 
 ## Try the lab
 
-Use Python 3.9 or later with the standard library. From the repository root, run the following commands. On Windows, `py -3` also works in place of `python3` for these offline steps.
+The original lab works with Python 3.9 or later and the standard library. From the repository root, run the following commands. On Windows, `py -3` also works in place of `python3` for these offline steps.
 
 ```sh
 python3 -B demo.py
-python3 -B -m unittest -v
+python3 -B -m unittest -v test_acceptance test_scoring
 python3 -B score.py
 ```
 
