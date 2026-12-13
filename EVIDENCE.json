@@ -1,0 +1,581 @@
+{
+  "path_format": "portable relative paths and python3",
+  "runs": [
+    {
+      "candidate": "defective.py",
+      "exit": 1,
+      "elapsed_ms": 407.06,
+      "report": {
+        "status": "FAIL",
+        "checks": {
+          "clean": "PASS",
+          "seeded": "FAIL",
+          "missing": "PASS",
+          "empty": "PASS",
+          "duplicate": "PASS",
+          "keys": "PASS",
+          "shifts": "PASS",
+          "negative": "PASS",
+          "decimal": "PASS"
+        },
+        "observations": [
+          {
+            "case": "clean",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-clean.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-clean.csv": "5222eb20201c6cf1d599ad2127e2fddf885948a7079230da46ab943a16dea9af"
+            },
+            "exit": 0,
+            "stdout": "{\"differences\": [], \"status\": \"match\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.7787
+          },
+          {
+            "case": "seeded",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-seeded.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-seeded.csv": "6b1efee2aa73461dce007a108a74390703e83a53d3c4e9817d0421e0bc833106"
+            },
+            "exit": 0,
+            "stdout": "{\"differences\": [], \"status\": \"match\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.9158
+          },
+          {
+            "case": "missing",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/missing.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "missing.csv": null
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.4854
+          },
+          {
+            "case": "empty",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-empty.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-empty.csv": "9b750f5f482141ad566360745adade8c6d6eb1a2960c21355a767673fc2a6915"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.486
+          },
+          {
+            "case": "duplicate",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-duplicate.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-duplicate.csv": "429c202848337c945eafe7993c16c15dbde6e0c65ea42a4cb384400cd6bcc138"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.4498
+          },
+          {
+            "case": "keys",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-keys.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-keys.csv": "dcbfee6d7607081bf30910583a1f93627dbe7d8a21dcdd6662d9b713aedda5d0"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.4357
+          },
+          {
+            "case": "shifts",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-shifts.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-shifts.csv": "28ac5ee19b787b718d8746b0858ace4ecfcfdb97109a3f38bd7e008cae54499f"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 37.7452
+          },
+          {
+            "case": "negative",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-negative.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-negative.csv": "7431a186163878d419e2a2e7cd4597ecbd8c00f077b93bde752bd1be973d8616"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.7613
+          },
+          {
+            "case": "decimal",
+            "command": [
+              "python3",
+              "-B",
+              "defective.py",
+              "fixtures/cash.csv",
+              "fixtures/book-decimal.csv"
+            ],
+            "sha256": {
+              "candidate": "8e965130e55dcb677bdea514a9056c3e5fc1fb971ba104c45494a1bf72edba75",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-decimal.csv": "e45b5f555d21e5a0fd6d032fb6155bef6088224e5f0b83c51514066fc6173703"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 37.4319
+          }
+        ]
+      }
+    },
+    {
+      "candidate": "control.py",
+      "exit": 0,
+      "elapsed_ms": 411.5,
+      "report": {
+        "status": "PASS",
+        "checks": {
+          "clean": "PASS",
+          "seeded": "PASS",
+          "missing": "PASS",
+          "empty": "PASS",
+          "duplicate": "PASS",
+          "keys": "PASS",
+          "shifts": "PASS",
+          "negative": "PASS",
+          "decimal": "PASS"
+        },
+        "observations": [
+          {
+            "case": "clean",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-clean.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-clean.csv": "5222eb20201c6cf1d599ad2127e2fddf885948a7079230da46ab943a16dea9af"
+            },
+            "exit": 0,
+            "stdout": "{\"differences\": [], \"status\": \"match\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 37.3791
+          },
+          {
+            "case": "seeded",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-seeded.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-seeded.csv": "6b1efee2aa73461dce007a108a74390703e83a53d3c4e9817d0421e0bc833106"
+            },
+            "exit": 1,
+            "stdout": "{\"differences\": [{\"book\": 1100, \"cash\": 1200, \"receipt\": \"R01\"}, {\"book\": 900, \"cash\": 800, \"receipt\": \"R02\"}], \"status\": \"discrepancy\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 38.3626
+          },
+          {
+            "case": "missing",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/missing.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "missing.csv": null
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 37.0433
+          },
+          {
+            "case": "empty",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-empty.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-empty.csv": "9b750f5f482141ad566360745adade8c6d6eb1a2960c21355a767673fc2a6915"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.3757
+          },
+          {
+            "case": "duplicate",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-duplicate.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-duplicate.csv": "429c202848337c945eafe7993c16c15dbde6e0c65ea42a4cb384400cd6bcc138"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.3264
+          },
+          {
+            "case": "keys",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-keys.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-keys.csv": "dcbfee6d7607081bf30910583a1f93627dbe7d8a21dcdd6662d9b713aedda5d0"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 36.7244
+          },
+          {
+            "case": "shifts",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-shifts.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-shifts.csv": "28ac5ee19b787b718d8746b0858ace4ecfcfdb97109a3f38bd7e008cae54499f"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 38.2486
+          },
+          {
+            "case": "negative",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-negative.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-negative.csv": "7431a186163878d419e2a2e7cd4597ecbd8c00f077b93bde752bd1be973d8616"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 38.7172
+          },
+          {
+            "case": "decimal",
+            "command": [
+              "python3",
+              "-B",
+              "control.py",
+              "fixtures/cash.csv",
+              "fixtures/book-decimal.csv"
+            ],
+            "sha256": {
+              "candidate": "f3b5b560d2254acea7cf16c0d5c53f418ee40ff5ddd56546076a592203f282b8",
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-decimal.csv": "e45b5f555d21e5a0fd6d032fb6155bef6088224e5f0b83c51514066fc6173703"
+            },
+            "exit": 2,
+            "stdout": "{\"status\": \"input_error\"}\r\n",
+            "stderr": "",
+            "elapsed_ms": 37.4336
+          }
+        ]
+      }
+    },
+    {
+      "candidate": "absent.py",
+      "exit": 2,
+      "elapsed_ms": 72.49,
+      "report": {
+        "status": "UNVERIFIED",
+        "checks": {
+          "clean": "UNVERIFIED",
+          "seeded": "UNVERIFIED",
+          "missing": "UNVERIFIED",
+          "empty": "UNVERIFIED",
+          "duplicate": "UNVERIFIED",
+          "keys": "UNVERIFIED",
+          "shifts": "UNVERIFIED",
+          "negative": "UNVERIFIED",
+          "decimal": "UNVERIFIED"
+        },
+        "observations": [
+          {
+            "case": "clean",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-clean.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-clean.csv": "5222eb20201c6cf1d599ad2127e2fddf885948a7079230da46ab943a16dea9af"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "seeded",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-seeded.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-seeded.csv": "6b1efee2aa73461dce007a108a74390703e83a53d3c4e9817d0421e0bc833106"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "missing",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/missing.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "missing.csv": null
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "empty",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-empty.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-empty.csv": "9b750f5f482141ad566360745adade8c6d6eb1a2960c21355a767673fc2a6915"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "duplicate",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-duplicate.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-duplicate.csv": "429c202848337c945eafe7993c16c15dbde6e0c65ea42a4cb384400cd6bcc138"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "keys",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-keys.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-keys.csv": "dcbfee6d7607081bf30910583a1f93627dbe7d8a21dcdd6662d9b713aedda5d0"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "shifts",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-shifts.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-shifts.csv": "28ac5ee19b787b718d8746b0858ace4ecfcfdb97109a3f38bd7e008cae54499f"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "negative",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-negative.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-negative.csv": "7431a186163878d419e2a2e7cd4597ecbd8c00f077b93bde752bd1be973d8616"
+            },
+            "error": "missing candidate artifact"
+          },
+          {
+            "case": "decimal",
+            "command": [
+              "python3",
+              "-B",
+              "absent.py",
+              "fixtures/cash.csv",
+              "fixtures/book-decimal.csv"
+            ],
+            "sha256": {
+              "candidate": null,
+              "ledger.py": "0552ce4306b6fba9403e4a2fa88a37f51f934ca5d3292a657f681aa58cdbc201",
+              "cash.csv": "423af801fed8f357662dffe8548dc36c92ea29890e266f8ee4e30c5391976405",
+              "book-decimal.csv": "e45b5f555d21e5a0fd6d032fb6155bef6088224e5f0b83c51514066fc6173703"
+            },
+            "error": "missing candidate artifact"
+          }
+        ]
+      }
+    }
+  ]
+}

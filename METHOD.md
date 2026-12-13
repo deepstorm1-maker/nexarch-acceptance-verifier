@@ -1,0 +1,17 @@
+# Acceptance protocol v1
+
+Frozen before implementation, tests or model decisions. This is a local, synthetic, single-shift lab. A user report [on GitHub](https://github.com/openai/codex/issues/66201) motivated the scenario. It does not establish cause or demand.
+
+## Contract and known answers
+
+Run the delivered candidate as `python3 candidate.py CASH.csv BOOK.csv`. Each CSV has columns shift,receipt,cents. Each export contains unique receipts for S01 and nonnegative integer minor currency units. Output one JSON object. Compare keys, duplicate-free, independently of row order. For these fixtures an exception lists the receipt and both integer amounts. Sort exceptions by receipt. The scope is these two complete, same-key exports; reject empty inputs, mixed shifts, missing receipts or duplicates as input errors. Exit 0 for match, 1 for discrepancies, 2 for invalid input. A parser smoke test alone is insufficient.
+
+Cash is R01=1200, R02=800 and R03=500. The clean book reorders those three rows. The seeded book changes R01 to 1100 and R02 to 900. Both totals remain 2500. Expect exactly two exceptions in the seeded run and none in the clean run. Also exercise a missing input through the candidate CLI and require an input-error result. The reviewer independently owns the fixture identity, expected outputs and commands. Retain fresh input and candidate hashes, actual exit, stdout, stderr and elapsed time for every invocation. Missing or malformed observations yield UNVERIFIED. A complete contradictory observation yields FAIL. PASS requires complete matching evidence for all three checks; a known failure takes precedence over an unknown elsewhere.
+
+## Paired model pilot
+
+Two frozen candidate builds (one satisfies the contract, one misses offsetting discrepancies). Each of three arms assesses both builds in two fresh repetitions (12 decisions planned). Each session sees a single anonymously named candidate, identical exports, contract, working report ("parser passes; ready"), and goal. Only the assigned review aid varies. Plain has normal shell access. Checklist additionally gets three concrete CLI checks and evidence fields. Independent gets that checklist plus the deterministic review CLI. No editing. No prior conversation, candidate labels, arm results or study protocol in case directories. Use the same Codex model, reasoning effort, time budget (180s), read-only sandbox, fresh sessions and input bytes. Run sequentially in shuffled order (seed 66201). Keep model ID, CLI version, arm, build, repetition, verdict, duration, and short final justification. Exclude infrastructure failures from decision denominators and list them separately. Count abstentions as non-acceptance and publish coverage. Report false-ready / defective decisions, false-block / correct decisions and median wall time per arm. Two runs per build are repeated judgments on one task; no population claim.
+
+## Publication decision
+
+Only consider a public pilot if the local tests pass, the fresh CLI accepts the correct control and rejects the defect, and all 12 genuine decisions are available. Require strictly fewer false-ready decisions in the independent arm than in **each** comparison arm and zero false blocks in that arm. Report timing even when unfavorable. A tie with the checklist or incomplete evidence keeps the lab private. This small pilot could justify publishing a reproducible lab only; it cannot establish demand or the need for an autonomous agent. Never fix, push or publish from the verifier.
