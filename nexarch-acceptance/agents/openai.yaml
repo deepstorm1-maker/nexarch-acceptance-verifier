@@ -1,0 +1,4 @@
+interface:
+  display_name: "NEXARCH Acceptance"
+  short_description: "Check a frozen delivery and reduce regression tests"
+  default_prompt: "Use $nexarch-acceptance to check this delivery against the brief and report reproducible evidence."
