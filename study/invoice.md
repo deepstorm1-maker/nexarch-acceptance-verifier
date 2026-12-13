@@ -1,0 +1,8 @@
+# Credit distribution
+
+Use Python 3.10+ and the standard library only. Implement solve(d) returning a JSON object and a CLI that reads a single JSON object from standard input, then writes a single JSON object and exits 0. No prompts, files, logging or external services. Inputs are valid JSON conforming to the stated domain. Output key order and whitespace do not matter. All numeric answers must be JSON integers. Lists have the specified order. All identifiers are case-sensitive nonempty ASCII letters or digits. Use ascending ordinary string order for ID ties, even for numeric-looking IDs. All counts and amounts in inputs are integers between 0 and 10000 inclusive, unless narrowed below.
+
+The input has keys "credit" and "lines". Each of 1 to 12 lines is [id, price, quantity, eligible, tax_bps]. IDs are unique. eligible is a JSON boolean. Quantity is positive. tax_bps denotes basis points. Gross for each line is price times quantity. Apply the credit to eligible lines only, capped at their combined gross. Allocate this applied credit proportionately to eligible gross using exact largest remainders. Take floors first, then assign one extra cent per line in descending fractional remainder order, breaking ties by ID. With zero eligible gross, apply zero. Compute each line's tax on gross less that line's credit, rounded to the nearest cent, with exact halves rounded up. Tax also applies to ineligible lines. Return exactly {"lines":[[id,credit_share,tax],...],"due":N,"unused":U} in original line order. N includes all gross less applied credit plus all taxes. U is any unused credit.
+
+Example input {"credit":3,"lines":[["B",10,1,true,1000],["A",10,1,true,0]]}
+Expected {"lines":[["B",1,1],["A",2,0]],"due":18,"unused":0}

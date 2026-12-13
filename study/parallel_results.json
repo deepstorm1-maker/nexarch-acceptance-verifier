@@ -1,0 +1,553 @@
+{
+  "python": "3.12.3",
+  "os": "Linux",
+  "calls_per_run": 36,
+  "runs": [
+    {
+      "round": 1,
+      "jobs": 1,
+      "seconds": 0.980986
+    },
+    {
+      "round": 1,
+      "jobs": 4,
+      "seconds": 0.267189
+    },
+    {
+      "round": 2,
+      "jobs": 4,
+      "seconds": 0.273978
+    },
+    {
+      "round": 2,
+      "jobs": 1,
+      "seconds": 0.969005
+    },
+    {
+      "round": 3,
+      "jobs": 1,
+      "seconds": 0.99835
+    },
+    {
+      "round": 3,
+      "jobs": 4,
+      "seconds": 0.27039
+    },
+    {
+      "round": 4,
+      "jobs": 4,
+      "seconds": 0.274029
+    },
+    {
+      "round": 4,
+      "jobs": 1,
+      "seconds": 0.969539
+    },
+    {
+      "round": 5,
+      "jobs": 1,
+      "seconds": 0.980304
+    },
+    {
+      "round": 5,
+      "jobs": 4,
+      "seconds": 0.272397
+    },
+    {
+      "round": 6,
+      "jobs": 4,
+      "seconds": 0.271273
+    },
+    {
+      "round": 6,
+      "jobs": 1,
+      "seconds": 0.958321
+    }
+  ],
+  "median_seconds": {
+    "1": 0.9749215,
+    "4": 0.271835
+  },
+  "speedup": 3.586,
+  "detected": 48,
+  "variant_replay": {
+    "invoice": [
+      {
+        "variant": 1,
+        "failing_cases": [
+          0,
+          1,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 2,
+        "failing_cases": [
+          0,
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "variant": 3,
+        "failing_cases": [
+          2,
+          5,
+          6,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 4,
+        "failing_cases": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 5,
+        "failing_cases": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          8,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 6,
+        "failing_cases": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 7,
+        "failing_cases": [
+          0,
+          1,
+          7
+        ]
+      },
+      {
+        "variant": 8,
+        "failing_cases": [
+          2,
+          4,
+          7,
+          8,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 9,
+        "failing_cases": [
+          0,
+          8
+        ]
+      },
+      {
+        "variant": 10,
+        "failing_cases": [
+          5,
+          6
+        ]
+      },
+      {
+        "variant": 11,
+        "failing_cases": [
+          7
+        ]
+      },
+      {
+        "variant": 12,
+        "failing_cases": [
+          2,
+          3,
+          5,
+          8,
+          11
+        ]
+      },
+      {
+        "variant": 13,
+        "failing_cases": [
+          3,
+          5
+        ]
+      },
+      {
+        "variant": 14,
+        "failing_cases": [
+          4,
+          8
+        ]
+      },
+      {
+        "variant": 15,
+        "failing_cases": [
+          2,
+          10
+        ]
+      },
+      {
+        "variant": 16,
+        "failing_cases": [
+          0,
+          1,
+          3,
+          5,
+          8,
+          11
+        ]
+      }
+    ],
+    "calendar": [
+      {
+        "variant": 1,
+        "failing_cases": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 2,
+        "failing_cases": [
+          1,
+          3,
+          4,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "variant": 3,
+        "failing_cases": [
+          2,
+          5,
+          6,
+          10
+        ]
+      },
+      {
+        "variant": 4,
+        "failing_cases": [
+          0,
+          1,
+          4,
+          5,
+          7,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 5,
+        "failing_cases": [
+          2,
+          3,
+          5,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 6,
+        "failing_cases": [
+          2,
+          3,
+          5,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 7,
+        "failing_cases": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 8,
+        "failing_cases": [
+          1,
+          3,
+          4,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "variant": 9,
+        "failing_cases": [
+          2,
+          6
+        ]
+      },
+      {
+        "variant": 10,
+        "failing_cases": [
+          1,
+          7
+        ]
+      },
+      {
+        "variant": 11,
+        "failing_cases": [
+          5,
+          8
+        ]
+      },
+      {
+        "variant": 12,
+        "failing_cases": [
+          3,
+          5
+        ]
+      },
+      {
+        "variant": 13,
+        "failing_cases": [
+          2,
+          8
+        ]
+      },
+      {
+        "variant": 14,
+        "failing_cases": [
+          2,
+          3,
+          4,
+          9
+        ]
+      },
+      {
+        "variant": 15,
+        "failing_cases": [
+          1,
+          2,
+          3,
+          4,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "variant": 16,
+        "failing_cases": [
+          3,
+          4,
+          8,
+          10
+        ]
+      }
+    ],
+    "stock": [
+      {
+        "variant": 1,
+        "failing_cases": [
+          0,
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "variant": 2,
+        "failing_cases": [
+          1,
+          5,
+          7,
+          9
+        ]
+      },
+      {
+        "variant": 3,
+        "failing_cases": [
+          0,
+          1,
+          5,
+          6,
+          9
+        ]
+      },
+      {
+        "variant": 4,
+        "failing_cases": [
+          2,
+          5,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "variant": 5,
+        "failing_cases": [
+          0,
+          5,
+          8,
+          10
+        ]
+      },
+      {
+        "variant": 6,
+        "failing_cases": [
+          0,
+          1,
+          3,
+          5,
+          7,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "variant": 7,
+        "failing_cases": [
+          0,
+          1,
+          2,
+          6,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "variant": 8,
+        "failing_cases": [
+          0,
+          1,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11
+        ]
+      },
+      {
+        "variant": 9,
+        "failing_cases": [
+          2,
+          5,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "variant": 10,
+        "failing_cases": [
+          1
+        ]
+      },
+      {
+        "variant": 11,
+        "failing_cases": [
+          10
+        ]
+      },
+      {
+        "variant": 12,
+        "failing_cases": [
+          8
+        ]
+      },
+      {
+        "variant": 13,
+        "failing_cases": [
+          1,
+          2,
+          5,
+          9
+        ]
+      },
+      {
+        "variant": 14,
+        "failing_cases": [
+          1,
+          2,
+          5,
+          7,
+          9,
+          11
+        ]
+      },
+      {
+        "variant": 15,
+        "failing_cases": [
+          0,
+          4,
+          8,
+          10
+        ]
+      },
+      {
+        "variant": 16,
+        "failing_cases": [
+          2,
+          5,
+          7,
+          8,
+          11
+        ]
+      }
+    ]
+  }
+}

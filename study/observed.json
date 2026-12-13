@@ -1,0 +1,608 @@
+{
+  "mode": "cli",
+  "totals": {
+    "baseline": {
+      "calls": 18,
+      "caught": 33,
+      "holdout": 12
+    },
+    "self_only": {
+      "calls": 18,
+      "caught": 34,
+      "holdout": 11
+    },
+    "fresh_only": {
+      "calls": 18,
+      "caught": 33,
+      "holdout": 11
+    },
+    "author": {
+      "calls": 36,
+      "caught": 36,
+      "holdout": 12
+    },
+    "fresh": {
+      "calls": 36,
+      "caught": 34,
+      "holdout": 12
+    },
+    "calculator": {
+      "calls": 384,
+      "caught": 36,
+      "holdout": 12
+    },
+    "base_calculator": {
+      "calls": 402,
+      "caught": 36,
+      "holdout": 12
+    },
+    "ref_author_inputs": {
+      "calls": 36,
+      "caught": 36,
+      "holdout": 12
+    },
+    "ref_fresh_inputs": {
+      "calls": 36,
+      "caught": 34,
+      "holdout": 12
+    },
+    "stress_upper": {
+      "calls": 384,
+      "caught": 36,
+      "holdout": 12
+    },
+    "author_min": {
+      "calls": 9,
+      "caught": 36,
+      "holdout": 9
+    },
+    "compact": {
+      "calls": 8,
+      "caught": 36,
+      "holdout": 6
+    }
+  },
+  "tasks": {
+    "invoice": {
+      "decisions": {
+        "baseline": "READY",
+        "self": "READY",
+        "fresh": "READY"
+      },
+      "dev_disagreements": 0,
+      "ref_disagreements": 0,
+      "incorrect_expectations": 0,
+      "selection": [
+        0,
+        3,
+        6
+      ],
+      "author_selection": [
+        0,
+        5,
+        7
+      ],
+      "best_author_same_budget": 12,
+      "scores": {
+        "baseline": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "lose credit on all-ineligible invoice"
+          ]
+        },
+        "self_only": {
+          "calls": 6,
+          "caught": 12,
+          "holdout": 3,
+          "missed": [],
+          "holdout_missed": [
+            1
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "fresh_only": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 3,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [
+            3
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "lose credit on all-ineligible invoice"
+          ]
+        },
+        "author": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "fresh": {
+          "calls": 12,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "lose credit on all-ineligible invoice"
+          ]
+        },
+        "calculator": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "base_calculator": {
+          "calls": 134,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_author_inputs": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_fresh_inputs": {
+          "calls": 12,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "lose credit on all-ineligible invoice"
+          ]
+        },
+        "stress_upper": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "author_min": {
+          "calls": 3,
+          "caught": 12,
+          "holdout": 2,
+          "missed": [],
+          "holdout_missed": [
+            2,
+            3
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "compact": {
+          "calls": 3,
+          "caught": 12,
+          "holdout": 1,
+          "missed": [],
+          "holdout_missed": [
+            1,
+            2,
+            3
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        }
+      }
+    },
+    "calendar": {
+      "decisions": {
+        "baseline": "READY",
+        "self": "READY",
+        "fresh": "READY"
+      },
+      "dev_disagreements": 0,
+      "ref_disagreements": 0,
+      "incorrect_expectations": 0,
+      "selection": [
+        1,
+        59
+      ],
+      "author_selection": [
+        1,
+        2,
+        5
+      ],
+      "best_author_same_budget": 11,
+      "scores": {
+        "baseline": {
+          "calls": 6,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "self_only": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            12
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "split touching disjoint crews"
+          ]
+        },
+        "fresh_only": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "exclude IDs ending at start plus one from span labels"
+          ]
+        },
+        "author": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "fresh": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "calculator": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "base_calculator": {
+          "calls": 134,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_author_inputs": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_fresh_inputs": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "stress_upper": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "author_min": {
+          "calls": 3,
+          "caught": 12,
+          "holdout": 3,
+          "missed": [],
+          "holdout_missed": [
+            4
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "compact": {
+          "calls": 2,
+          "caught": 12,
+          "holdout": 2,
+          "missed": [],
+          "holdout_missed": [
+            1,
+            2
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        }
+      }
+    },
+    "stock": {
+      "decisions": {
+        "baseline": "READY",
+        "self": "READY",
+        "fresh": "READY"
+      },
+      "dev_disagreements": 0,
+      "ref_disagreements": 0,
+      "incorrect_expectations": 0,
+      "selection": [
+        0,
+        6,
+        83
+      ],
+      "author_selection": [
+        1,
+        8,
+        10
+      ],
+      "best_author_same_budget": 12,
+      "scores": {
+        "baseline": {
+          "calls": 6,
+          "caught": 10,
+          "holdout": 4,
+          "missed": [
+            11,
+            12
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "discard expired lots when no orders are filled",
+            "reject exact atomic fits"
+          ]
+        },
+        "self_only": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            10
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "sort digit lot ties numerically"
+          ]
+        },
+        "fresh_only": {
+          "calls": 6,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "discard expired lots when no orders are filled"
+          ]
+        },
+        "author": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "fresh": {
+          "calls": 12,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "discard expired lots when no orders are filled"
+          ]
+        },
+        "calculator": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "base_calculator": {
+          "calls": 134,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_author_inputs": {
+          "calls": 12,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "ref_fresh_inputs": {
+          "calls": 12,
+          "caught": 11,
+          "holdout": 4,
+          "missed": [
+            11
+          ],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": [
+            "discard expired lots when no orders are filled"
+          ]
+        },
+        "stress_upper": {
+          "calls": 128,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "author_min": {
+          "calls": 3,
+          "caught": 12,
+          "holdout": 4,
+          "missed": [],
+          "holdout_missed": [],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        },
+        "compact": {
+          "calls": 3,
+          "caught": 12,
+          "holdout": 3,
+          "missed": [],
+          "holdout_missed": [
+            1
+          ],
+          "gain_vs_author": [],
+          "loss_vs_author": []
+        }
+      }
+    }
+  },
+  "timing": {
+    "python": "3.12.3",
+    "os": "Linux",
+    "prepare_seconds": 10.448103,
+    "runs": [
+      {
+        "round": 1,
+        "suite": "author",
+        "calls": 36,
+        "seconds": 0.968041
+      },
+      {
+        "round": 1,
+        "suite": "author_min",
+        "calls": 9,
+        "seconds": 0.2661
+      },
+      {
+        "round": 1,
+        "suite": "compact",
+        "calls": 8,
+        "seconds": 0.229098
+      },
+      {
+        "round": 1,
+        "suite": "calculator",
+        "calls": 384,
+        "seconds": 10.190871
+      },
+      {
+        "round": 2,
+        "suite": "author_min",
+        "calls": 9,
+        "seconds": 0.249851
+      },
+      {
+        "round": 2,
+        "suite": "compact",
+        "calls": 8,
+        "seconds": 0.227591
+      },
+      {
+        "round": 2,
+        "suite": "calculator",
+        "calls": 384,
+        "seconds": 9.726678
+      },
+      {
+        "round": 2,
+        "suite": "author",
+        "calls": 36,
+        "seconds": 0.952372
+      },
+      {
+        "round": 3,
+        "suite": "compact",
+        "calls": 8,
+        "seconds": 0.22258
+      },
+      {
+        "round": 3,
+        "suite": "calculator",
+        "calls": 384,
+        "seconds": 10.103064
+      },
+      {
+        "round": 3,
+        "suite": "author",
+        "calls": 36,
+        "seconds": 0.954226
+      },
+      {
+        "round": 3,
+        "suite": "author_min",
+        "calls": 9,
+        "seconds": 0.244857
+      }
+    ],
+    "median_seconds": {
+      "author": 0.954226,
+      "author_min": 0.249851,
+      "compact": 0.227591,
+      "calculator": 10.103064
+    }
+  }
+}

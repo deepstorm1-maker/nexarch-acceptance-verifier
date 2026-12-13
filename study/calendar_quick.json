@@ -1,0 +1,196 @@
+[
+  {
+    "input": {
+      "start": 2,
+      "end": 11,
+      "limit": 3,
+      "events": [
+        [
+          "A",
+          5,
+          8,
+          1
+        ],
+        [
+          "01",
+          8,
+          14,
+          4
+        ],
+        [
+          "10",
+          11,
+          12,
+          3
+        ],
+        [
+          "Z",
+          14,
+          16,
+          3
+        ],
+        [
+          "10",
+          10,
+          12,
+          3
+        ],
+        [
+          "A",
+          7,
+          13,
+          4
+        ],
+        [
+          "10",
+          7,
+          12,
+          2
+        ],
+        [
+          "A",
+          2,
+          4,
+          3
+        ],
+        [
+          "01",
+          12,
+          19,
+          2
+        ],
+        [
+          "A",
+          7,
+          11,
+          1
+        ],
+        [
+          "A",
+          15,
+          18,
+          4
+        ],
+        [
+          "10",
+          13,
+          17,
+          2
+        ]
+      ]
+    },
+    "expected": {
+      "peak": 14,
+      "minutes": 52,
+      "spans": [
+        [
+          7,
+          11,
+          [
+            "01",
+            "10",
+            "A"
+          ]
+        ]
+      ]
+    },
+    "detects": [
+      "count inclusive finishes",
+      "replace repeated IDs",
+      "treat limit as overload",
+      "split on changes of contributors",
+      "retain first IDs only",
+      "count events instead of people",
+      "drop right-clipped events",
+      "deduplicate concurrent IDs",
+      "count the excluded right edge in peak"
+    ]
+  },
+  {
+    "input": {
+      "start": 3,
+      "end": 16,
+      "limit": 0,
+      "events": [
+        [
+          "A",
+          10,
+          14,
+          1
+        ],
+        [
+          "01",
+          12,
+          14,
+          4
+        ],
+        [
+          "Z",
+          11,
+          17,
+          3
+        ],
+        [
+          "10",
+          10,
+          11,
+          4
+        ],
+        [
+          "A",
+          0,
+          4,
+          4
+        ],
+        [
+          "Z",
+          4,
+          6,
+          3
+        ],
+        [
+          "10",
+          12,
+          19,
+          1
+        ]
+      ]
+    },
+    "expected": {
+      "peak": 9,
+      "minutes": 45,
+      "spans": [
+        [
+          3,
+          6,
+          [
+            "A",
+            "Z"
+          ]
+        ],
+        [
+          10,
+          16,
+          [
+            "01",
+            "10",
+            "A",
+            "Z"
+          ]
+        ]
+      ]
+    },
+    "detects": [
+      "count inclusive finishes",
+      "drop overlapping left edge",
+      "replace repeated IDs",
+      "treat limit as overload",
+      "split on changes of contributors",
+      "retain first IDs only",
+      "count events instead of people",
+      "drop right-clipped events",
+      "exclude IDs ending at start plus one from span labels",
+      "split touching disjoint crews"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+# Occupancy windows
+
+Use Python 3.10+ and the standard library only. Implement solve(d) returning a JSON object and a CLI that reads a single JSON object from standard input, then writes a single JSON object and exits 0. No prompts, files, logging or external services. Inputs are valid JSON conforming to the stated domain. Output key order and whitespace do not matter. All numeric answers must be JSON integers. Lists have the specified order. All identifiers are case-sensitive nonempty ASCII letters or digits. Use ascending ordinary string order for ID ties, even for numeric-looking IDs. All counts and amounts in inputs are integers between 0 and 10000 inclusive, unless narrowed below.
+
+The input has keys "start", "end", "limit", "events". The reporting window is [start,end), start < end. Each of 0 to 20 events is [id,begin,finish,people] with begin < finish and people positive. IDs may repeat. Each event contributes people throughout its half-open interval, including repeated IDs independently. Clip events to the window. Return exactly {"peak":P,"minutes":M,"spans":[[a,b,[ids...]],...]} where P is the largest concurrent headcount inside the window (0 if empty) and M is total person-minutes inside the window. List all maximal contiguous intervals where concurrent headcount is strictly greater than limit, in time order. Merge touching overloaded intervals even if contributors change. Inside each merged span list all distinct IDs active for positive time during any part of that span in ascending order. No overloaded minutes means an empty spans list.
+
+Example input {"start":1,"end":6,"limit":2,"events":[["B",0,3,3],["A",3,5,4]]}
+Expected {"peak":4,"minutes":14,"spans":[[1,5,["A","B"]]]}

@@ -1,0 +1,8 @@
+# Warehouse allocation
+
+Use Python 3.10+ and the standard library only. Implement solve(d) returning a JSON object and a CLI that reads a single JSON object from standard input, then writes a single JSON object and exits 0. No prompts, files, logging or external services. Inputs are valid JSON conforming to the stated domain. Output key order and whitespace do not matter. All numeric answers must be JSON integers. Lists have the specified order. All identifiers are case-sensitive nonempty ASCII letters or digits. Use ascending ordinary string order for ID ties, even for numeric-looking IDs. All counts and amounts in inputs are integers between 0 and 10000 inclusive, unless narrowed below.
+
+The input has keys "lots" and "orders". Each of 0 to 12 lots is [id,expiry,qty]. Each of 0 to 12 orders is [id,day,qty,allow_partial]. Quantities are positive. IDs are unique within lots and within orders. allow_partial is a JSON boolean. Process orders by increasing day then order ID. All lots are available initially. A lot is usable on its expiry day. Fill from the earliest expiry first, breaking ties by lot ID. If total usable stock is insufficient, an order without partial permission takes nothing. With partial permission take as much as possible. Return exactly {"orders":[[order_id,[[lot_id,units],...],shortfall],...],"left":[[lot_id,units],...]}. Show orders in ORIGINAL input order. For each, report only positive picks in picking order, and requested minus supplied as shortfall. In left, include every positive remainder even if expired, ordered by lot ID. Empty lists are allowed.
+
+Example input {"lots":[["B",1,1],["A",1,2]],"orders":[["Z",1,4,false],["Y",1,2,true]]}
+Expected {"orders":[["Z",[],4],["Y",[["A",2]],0]],"left":[["B",1]]}

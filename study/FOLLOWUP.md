@@ -1,0 +1,7 @@
+# Follow-up after seeing the registered comparison
+
+The saved baseline plus author probes catch 36/36 registered faults, leaving no headroom on detection count. Test a new capability separately. Minimize regression probes by solving exact set cover over the 12 fault bits of each task. Freeze a minimum-cardinality representative chosen in input order, keeping an existing solution on ties. For each task use the fixed stress pool and independently calculated expectations. Compare uncompressed author probes (12 per task), their own optimum, the compact stress probes and the full stress pool. Measure actual CLI calls and wall time on the three unchanged programs in three runs per mode, cycling order. One-time preparation and recurring replay are separate.
+
+Zero-based stress selections already determined before the holdout evaluations are invoice [0, 3, 6], calendar [1, 59], stock [0, 6, 83]. The author optima are invoice [0, 5, 7], calendar [1, 2, 5], stock [1, 8, 10]. For equal budget compare the maximum registered coverage possible with author probes at 3, 2, 3 slots respectively.
+
+Next ask a fresh author per task to write four additional realistic regressions from the brief and a list of excluded fault types. Give no access to the solutions, example suites, selected inputs, results or generators. Freeze all 12. Report all, even if a variant is hard to activate. Measure these separately on the same fixed probes. Do not use them to update the minimized suite or make broad statistical claims. This is an exploratory holdout.
